@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech Web - FIAP</title>
+
+    <!-- Chamada para Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="/dist/css/output.css">
+</head>
+
+<body class="bg-background-main dark:bg-background-main-light text-font-primary dark:text-font-primary-light font-main">
+    <header
+        class="w-full bg-background-nav dark:bg-background-nav-light border-b border-grafity sticky top-0 z-50 backdrop-blur-md">
+
+        <nav class="w-full flex items-center justify-between px-3 md:px-10 h-[12dvh]">
+
+            <!-- Logo -->
+            <figure class="w-14 h-14 md:w-19 md:h-19 flex items-center justify-center shrink-0">
+                <img src="/dist/image/finanze-ai-logo-icon.png" alt="" class="w-full h-full">
+            </figure>
+
+            <!-- Menu -->
+            <ul class="hidden xl:flex items-center gap-2 xl:gap-3">
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-building-columns"></i>Dashboard
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-left-right"></i>Transações
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-coins"></i>Orçamentos
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-bullseye"></i>Metas
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-arrow-trend-up"></i>Investimentos
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-burst"></i>IA
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-chart-pie"></i>Relatórios
+                    </a>
+                </li>
+
+                <li
+                    class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-wallet"></i>Carteiras
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Ações -->
+            <div class="flex items-center gap-3">
+
+                <button
+                    class="w-10 h-10 bg-linear-to-r from-btn1 to-btn2 dark:from-btn1-light dark:to-btn2-light dark:text-background-main-light text-background-main  rounded-full hover:scale-110 duration-300">
+                    AS
+                </button>
+
+                <button id="btn-theme">
+                    <i class="fa-solid fa-moon dark:text-font-secondary-light text-font-secondary"></i>
+                </button>
+
+                <!-- Hamburgue -->
+                <label for="menu-toggle" class="xl:hidden text-font-secondary-light text-2xl cursor-pointer">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+
+            </div>
+
+            <!-- Controle -->
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <!-- Menu mobile -->
+            <div
+                class="absolute top-[12dvh] left-0 w-full bg-background-nav dark:bg-background-nav-light border-b border-grafity hidden peer-checked:block lg:hidden z-50">
+
+                <ul class="grid grid-cols-3 gap-3 p-5">
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-building-columns"></i>Dashboard
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-left-right"></i>Transações
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-coins"></i>Orçamentos
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye"></i>Metas
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-trend-up"></i>Investimentos
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-burst"></i>IA
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-chart-pie"></i>Relatórios
+                        </a>
+                    </li>
+
+                    <li
+                        class="whitespace-nowrap text-font-secondary dark:text-font-secondary-light p-2 rounded-xl duration-500 hover:bg-grafity hover:text-font-primary">
+                        <a href="#" class="flex items-center gap-2">
+                            <i class="fa-solid fa-wallet"></i>Carteiras
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="px-4 md:px-10 lg:px-16">
+
+        <section>
+            <h1 class="text-[7vmin] mt-3.5 font-semibold">Orçamentos</h1>
+
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[3vmin]">
+                    Defina limites mensais e mantenha o controle
+                </p>
+
+                <button
+                    class="w-fit text-background-main dark:text-background-main-light bg-linear-to-r from-btn1 to-btn2 dark:from-btn1-light dark:to-btn2-light p-2.5 rounded-full font-semibold">
+                    + Novo orçamento
+                </button>
+
+            </div>
+        </section>
+
+        <!-- CARDS GRID -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-5">
+
+            <!-- CARD 1 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-[3vmin]">Alimentação</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">85%</p>
+                </div>
+
+                <div class="flex justify-between items-center mt-2">
+                    <h3 class="font-bold text-[5vmin]">R$ 850,00</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">/ R$ 1.000,00
+                    </p>
+                </div>
+
+                <div class="w-full bg-progress dark:bg-progress-light rounded-full h-2 my-1.5">
+                    <div
+                        class="bg-linear-to-r from-btn1 to-btn2 dark:from-btn1-light dark:to-btn2-light rounded-full h-2 w-[85%]">
+                    </div>
+                </div>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin]">
+                    R$ 150,00 disponível
+                </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-[3vmin]">Transporte</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">84%</p>
+                </div>
+
+                <div class="flex justify-between items-center mt-2">
+                    <h3 class="font-bold text-[5vmin]">R$ 420,00</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">/ R$ 500,00</p>
+                </div>
+
+                <div class="w-full bg-progress dark:bg-progress-light rounded-full h-2 my-1.5">
+                    <div
+                        class="bg-linear-to-r from-btn1 to-btn2 dark:from-btn1-light dark:to-btn2-light rounded-full h-2 w-[84%]">
+                    </div>
+                </div>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin]">
+                    R$ 80,00 disponível
+                </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-[3vmin]">Lazer</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">95%</p>
+                </div>
+
+                <div class="flex justify-between items-center mt-2">
+                    <h3 class="font-bold text-[5vmin]">R$ 380,00</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">/ R$ 400,00</p>
+                </div>
+
+                <div class="w-full bg-progress dark:bg-progress-light rounded-full h-2 my-1.5">
+                    <div class="bg-progress-less dark:bg-progress-less-light rounded-full h-2 w-[95%]"></div>
+                </div>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin]">
+                    R$ 20,00 disponível
+                </p>
+            </div>
+
+            <!-- CARD 4 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-[3vmin]">Moradia</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">100%</p>
+                </div>
+
+                <div class="flex justify-between items-center mt-2">
+                    <h3 class="font-bold text-[5vmin]">R$ 1.800,00</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">/ R$ 1.800,00
+                    </p>
+                </div>
+
+                <div class="w-full bg-progress dark:bg-progress-light rounded-full h-2 my-1.5">
+                    <div class="bg-progress-less dark:bg-progress-less-light rounded-full h-2 w-full"></div>
+                </div>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin]">
+                    Limite atingido
+                </p>
+            </div>
+
+            <!-- CARD 5 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-[3vmin]">Educação</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">50%</p>
+                </div>
+
+                <div class="flex justify-between items-center mt-2">
+                    <h3 class="font-bold text-[5vmin]">R$ 300,00</h3>
+                    <p class="text-[2vmin] text-font-secondary dark:text-font-secondary-light font-bold">/ R$ 600,00</p>
+                </div>
+
+                <div class="w-full bg-progress dark:bg-progress-light rounded-full h-2 my-1.5">
+                    <div
+                        class="bg-linear-to-r from-btn1 to-btn2 dark:from-btn1-light dark:to-btn2-light rounded-full h-2 w-[50%]">
+                    </div>
+                </div>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin]">
+                    R$ 300,00 disponível
+                </p>
+            </div>
+
+            <!-- CARD 6 -->
+            <div
+                class="bg-card-Background dark:bg-card-Background-light p-5 rounded-3xl border border-grafity dark:border-grafity-light">
+                <div class="flex items-center">
+                    <i class="fa-regular fa-bell mr-2 text-btn1"></i>
+                    <p class="text-[2.5vmin] text-btn1 font-bold">Sugestão da IA</p>
+                </div>
+
+                <h3 class="font-bold text-[3vmin] m-0.5 leading-6">
+                    Você poderia reservar mais R$ 200/mês para Educação.
+                </h3>
+
+                <p class="text-font-secondary dark:text-font-secondary-light text-[2vmin] mt-1.5">
+                    Com seu padrão atual de gastos, há espaço para investir em qualificação sem comprometer o orçamento.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+    <script src="/dist/App/main.js"></script>
+</body>
+
+</html>

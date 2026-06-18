@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@theme {
+    --font-main: Lato, sans-serif;
+    --color-background-main: #080B14;
+    --color-card-Background: #111827;
+    --color-progress: #1E293B;
+    --color-progress-less: #EF4444;
+    --color-background-nav: #3341554D;
+    --color-grafity: #475569;
+    --color-font-primary: #F8FAFC;
+    --color-font-secondary: #CBD5E1;
+    --color-btn1: #6EE7C8;
+    --color-btn2: #B8FFF0;
+    /* Cores light */
+    --color-background-main-light: #F8FAFC;
+    --color-card-Background-light: #FFFFFF;
+    --color-background-nav-light: rgba(255, 255, 255, 0.7);
+    --color-grafity-light: #E2E8F0;
+    --color-font-primary-light: #0F172A;
+    --color-font-secondary-light: #475569;
+    --color-progress-light: #E2E8F0;
+    --color-progress-less-light: #EF4444;
+    --color-btn1-light: #10B981;
+    --color-btn2-light: #34D399;
+}
